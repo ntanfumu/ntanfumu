@@ -1,4 +1,4 @@
-# Olá, eu sou o Manuel Filipe Ntanfumu 👋
+# Olá, sou o Manuel Filipe Ntanfumu 👋
 
 Analista de TI em transição para **Analytics Engineering**. No dia a dia trabalho com monitoramento, SLAs e resolução de incidentes em ambientes de alta criticidade, e levo essa disciplina para a construção de pipelines de dados confiáveis.
 
